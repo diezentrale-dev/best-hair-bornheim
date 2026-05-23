@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Best Hair — Friseursalon für Damen & Herren in Frankfurt-Bornheim. Schnitt, Färben, Strähnchen & Bartpflege an der Berger Straße. Mo–Fr 9–19 Uhr." />
+  <title>Best Hair · Friseursalon Damen &amp; Herren · Frankfurt am Main</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      try {
+        if (sessionStorage.getItem("bh-gate-v1") === "1") {
+          document.documentElement.classList.add("site-gate-ok");
+        }
+      } catch (_) {
+        /* private mode oder blockiert → Zugang bleibt gesperrt bis Eingabe */
+      }
+    })();
+  </script>
+</head>
+<body>
+  <div id="site-gate" class="site-gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+    <div class="site-gate-card">
+      <p class="site-gate-brand"><strong>Best Hair</strong></p>
+      <h1 id="gate-title" class="site-gate-title">Zugriff</h1>
+      <p class="site-gate-hint">Diese Entwurfsversion ist passwortgeschützt. Bitte Passwort eingeben.</p>
+      <form class="site-gate-form" id="site-gate-form" autocomplete="current-password">
+        <label class="site-gate-label" for="site-gate-password">Passwort</label>
+        <input id="site-gate-password" class="site-gate-input" type="password" name="password" required autocomplete="current-password" />
+        <button type="submit" class="btn btn-primary site-gate-submit">Seite öffnen</button>
+        <p class="site-gate-error" id="site-gate-error" hidden role="alert">Passwort falsch. Bitte erneut versuchen.</p>
+      </form>
+    </div>
+  </div>
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <header class="site-header" id="top" data-header>
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Best Hair Friseursalon Start">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">
+          <strong>Best Hair</strong>
+          <span>Friseur · Damen &amp; Herren</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Hauptnavigation">
+        <a href="#ueber">Über uns</a>
+        <a href="#leistungen">Leistungen</a>
+        <a href="#preise">Preise</a>
+        <a href="#galerie">Galerie</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-quiet" href="tel:+4969461171">Anrufen</a>
+        <a class="btn btn-primary" href="tel:+4969461171">Termin vereinbaren</a>
+      </div>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" data-nav-toggle>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+    </div>
+    <div class="mobile-nav" id="mobile-nav" data-mobile-nav hidden>
+      <a href="#ueber">Über uns</a>
+      <a href="#leistungen">Leistungen</a>
+      <a href="#preise">Preise</a>
+      <a href="#galerie">Galerie</a>
+      <a href="#kontakt">Kontakt</a>
+      <a class="btn btn-primary" href="tel:+4969461171">Termin vereinbaren</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-label="Einleitung">
+      <div class="hero-media" role="presentation">
+        <picture>
+          <source srcset="assets/hero.jpg" />
+          <img src="assets/hero.jpg" alt="Präziser Haarschnitt im Salon für Damen und Herren" width="1400" height="934" decoding="async" fetchpriority="high" />
+        </picture>
+        <div class="hero-gradient" aria-hidden="true"></div>
+      </div>
+      <div class="hero-content">
+        <p class="eyebrow reveal" data-reveal>Frankfurt · Bornheim · Nordend</p>
+        <h1 class="hero-title reveal" data-reveal>
+          <span class="line-wrap"><span class="line" style="--d: 0">Schnitt, Farbe &amp; Stil</span></span>
+          <span class="line-wrap accent"><span class="line" style="--d: 1">für Sie &amp; Ihn.</span></span>
+        </h1>
+        <p class="hero-lead reveal" data-reveal>
+          Unser Salon an der Berger Straße kümmert sich um&nbsp;<strong>Damen und Herren</strong>: von trendigen und klassischen
+          Schnitten über <strong>Färbungen, Strähnchen und Tönungen</strong> bis zu Bartpflege und Feinstyling –
+          immer persönlich, sauber ausgeführt und mit klarer Beratung vor dem Start.
+        </p>
+        <div class="hero-cta-row reveal" data-reveal>
+          <a class="btn btn-primary btn-lg" href="tel:+4969461171">Termin vereinbaren</a>
+          <a class="btn btn-ghost btn-lg" href="https://maps.app.goo.gl/bamU2jAk8qkLGv2j8" target="_blank" rel="noopener noreferrer">Route &amp; Öffnungszeiten</a>
+        </div>
+        <div class="hero-trust reveal" data-reveal>
+          <div class="rating-block" aria-label="Google-Bewertung Kunden">
+            <div class="stars" aria-hidden="true">
+              <span class="star-symbol">★</span>
+              <span class="star-symbol">★</span>
+              <span class="star-symbol">★</span>
+              <span class="star-symbol">★</span>
+              <span class="star-symbol star-muted">★</span>
+            </div>
+            <div class="rating-meta">
+              <strong>4,3 / 5</strong>
+              <span>Bewertung · über 200 Stimmen</span>
+            </div>
+          </div>
+          <p class="trust-note">Für&nbsp;Sie &amp; Ihn&nbsp;– inkl.&nbsp;Farblooks &amp; Bartpflege. Mitten auf der Berger Straße · barrierefrei zugänglich.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-split" id="ueber">
+      <div class="container split">
+        <div class="split-copy">
+          <h2 class="section-title reveal" data-reveal>Über uns</h2>
+          <p class="reveal" data-reveal>
+            <strong>Best Hair</strong> ist Ihr Friseursalon für <strong>Damen und Herren</strong> im lebendigen Bornheim&nbsp;– mitten auf der Berger Straße.
+            Wir kombinieren handwerkliche Präzision mit Trends, die zu Ihnen passen:
+            ob kurzer Herrenschnitt, langer Damenschnitt, Balayage, kräftige Tönung oder dezente Strähnchen –
+            Sie erklären den Wunsch, wir erklären den Weg.
+          </p>
+          <ul class="pill-list reveal" data-reveal>
+            <li>Schnitte für alle Längen – modern, klassisch und persönlich beraten</li>
+            <li>Färben, Tönen, Strähnchen &amp; Pflege – abgestimmt auf Haarstruktur</li>
+            <li>Bartpflege &amp; Konturen für Herren · Rollstuhlgerechter Eingang &amp; WC</li>
+          </ul>
+        </div>
+        <div class="split-visual reveal" data-reveal>
+          <div class="float-card">
+            <img src="assets/ueber.jpg" alt="Friseursalon mit Spiegeln und Arbeitsplätzen — helle Räume" width="900" height="600" loading="lazy" decoding="async" />
+            <div class="float-badge">
+              <span>Best Hair</span>
+              <strong>Berger Straße</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-services" id="leistungen">
+      <div class="container">
+        <div class="section-head reveal" data-reveal>
+          <h2 class="section-title">Leistungen</h2>
+          <p class="section-intro">Vom klassischen Schnitt bis zur Farbveränderung – für Damen, Herren und Kinder.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card reveal" data-reveal>
+            <h3>Haarschnitte &amp; Beratung</h3>
+            <p>Sie bringen den Alltag, wir bringen die Form: Beratung zu Gesicht, Struktur und Pflege,
+              dann Präzision mit Schere und Maschine – ob kurz, mittellang oder lang.</p>
+          </article>
+          <article class="service-card reveal" data-reveal>
+            <h3>Damenstil &amp; Styling</h3>
+            <p>Schnitte mit Bewegung, Pony, Stufen oder glatter Linie. Finish mit Föhn, Glätteisen oder natürlich texturiert –
+              je nach Typ und Tagesform.</p>
+          </article>
+          <article class="service-card reveal" data-reveal>
+            <h3>Herrenschnitt &amp; Kurzhaar</h3>
+            <p>Konturen, Übergänge und Maschinenschnitte mit handwerklicher Ruhe. Von klassisch gepflegt bis modern urban.</p>
+          </article>
+          <article class="service-card reveal" data-reveal>
+            <h3>Färben &amp; Tönen</h3>
+            <p>Ansatzfarbe, komplette Tönung oder Farbrefresh: wir wählen Produkte und Verweilzeiten passend zu Wunschton und Haarzustand.</p>
+          </article>
+          <article class="service-card reveal" data-reveal>
+            <h3>Strähnchen &amp; Lichtreflexe</h3>
+            <p>Subtile bis kräftige Aufhellungen, Balayage-Feeling oder klassische Folien – für mehr Dimension ohne „künstlich“.</p>
+          </article>
+          <article class="service-card reveal" data-reveal>
+            <h3>Bart, Wash &amp; Pflege</h3>
+            <p>Bart trimmen und konturieren, Augenbrauen leicht in Form, Wash &amp; Massage –
+              damit sich Kopfhaut und Endresultat gut anfühlen.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-pricing" id="preise">
+      <div class="container">
+        <div class="section-head reveal" data-reveal>
+          <h2 class="section-title">Preise</h2>
+          <p class="section-intro">Orientierungswerte in Euro — der genaue Preis hängt von Aufwand und Länge ab. Zahlung vor Ort bar.</p>
+        </div>
+        <div class="price-layout">
+          <div class="price-panel reveal" data-reveal>
+            <h3>Haarschnitte</h3>
+            <table class="price-table">
+              <tbody>
+                <tr><th scope="row">Damen — Waschen &amp; Schneiden</th><td>ab 32 €</td></tr>
+                <tr><th scope="row">Damen — Waschen, Schneiden &amp; Föhnen</th><td>ab 38 €</td></tr>
+                <tr><th scope="row">Herren — Maschinen- &amp; Scherschnitt</th><td>ab 18 €</td></tr>
+                <tr><th scope="row">Herren — Waschen &amp; Schneiden</th><td>ab 22 €</td></tr>
+                <tr><th scope="row">Kinder (bis 12 J.)</th><td>ab 15 €</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="price-panel reveal" data-reveal>
+            <h3>Farbe &amp; Licht</h3>
+            <table class="price-table">
+              <tbody>
+                <tr><th scope="row">Ansatzfarbe / Tönung</th><td>ab 35 €</td></tr>
+                <tr><th scope="row">Komplettfarbe (mittellang)</th><td>ab 55 €</td></tr>
+                <tr><th scope="row">Strähnchen / Mini-Highlights</th><td>ab 45 €</td></tr>
+                <tr><th scope="row">Glossing &amp; Pflegefinish</th><td>ab 18 €</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="price-panel reveal" data-reveal>
+            <h3>Bart &amp; Extras</h3>
+            <table class="price-table">
+              <tbody>
+                <tr><th scope="row">Bart trimmen / konturieren</th><td>ab 10 €</td></tr>
+                <tr><th scope="row">Schnitt (Herren) + Bart</th><td>ab 30 €</td></tr>
+                <tr><th scope="row">Augenbrauen zupfen</th><td>ab 8 €</td></tr>
+                <tr><th scope="row">Kopfmassage &amp; Wash</th><td>ab 8 €</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="price-panel highlight reveal" data-reveal>
+            <h3>Hinweise</h3>
+            <table class="price-table">
+              <tbody>
+                <tr><th scope="row">Zahlung</th><td>Bar vor Ort</td></tr>
+                <tr><th scope="row">Termin</th><td>Telefonisch empfohlen</td></tr>
+                <tr><th scope="row">Barrierefreiheit</th><td>Eingang &amp; WC</td></tr>
+              </tbody>
+            </table>
+            <p class="price-footnote">Individuelle Preise nach Beratung — wir nennen Ihnen den Betrag vor dem Start.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-gallery" id="galerie" aria-label="Stimmung &amp; Salon">
+      <div class="container">
+        <div class="section-head reveal" data-reveal>
+          <h2 class="section-title">Stimmung</h2>
+          <p class="section-intro">Beratung, Handwerk und ruhige Atmosphäre – so arbeiten wir.</p>
+        </div>
+      </div>
+      <div class="gallery-strip" data-gallery>
+        <figure class="gallery-item reveal" data-reveal>
+          <img src="assets/galerie-1.jpg" alt="Friseur beim Schneiden — Detail mit Schere" width="900" height="600" loading="lazy" decoding="async" />
+        </figure>
+        <figure class="gallery-item reveal" data-reveal>
+          <img src="assets/galerie-3.jpg" alt="Präzise Schnittarbeit mit Schere und Kamm" width="900" height="600" loading="lazy" decoding="async" />
+        </figure>
+        <figure class="gallery-item reveal" data-reveal>
+          <img src="assets/galerie-4.jpg" alt="Sauberer Kurzhaarschnitt — Ergebnis im Spiegel" width="900" height="600" loading="lazy" decoding="async" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-hours" id="zeiten">
+      <div class="container hours-grid">
+        <div class="hours-card reveal" data-reveal>
+          <h2 class="section-title">Öffnungszeiten</h2>
+          <dl class="hours-list">
+            <div><dt>Montag – Freitag</dt><dd>9:00 – 19:00 Uhr</dd></div>
+            <div><dt>Samstag</dt><dd>9:00 – 17:00 Uhr</dd></div>
+            <div><dt>Sonntag</dt><dd>geschlossen</dd></div>
+          </dl>
+          <p class="muted">Änderungen an Feiertagen bitten wir telefonisch zu erfragen.</p>
+        </div>
+        <div class="map-card reveal" data-reveal>
+          <div class="map-card-inner">
+            <h3>So finden Sie uns</h3>
+            <p>Berger Str. 165 · 60385 Frankfurt am Main</p>
+            <a class="btn btn-primary" href="https://maps.app.goo.gl/bamU2jAk8qkLGv2j8" target="_blank" rel="noopener noreferrer">In Google Maps öffnen</a>
+          </div>
+          <div class="map-accent" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-contact" id="kontakt">
+      <div class="container contact">
+        <div class="contact-copy reveal" data-reveal>
+          <h2 class="section-title">Kontakt</h2>
+          <p>Kurzfristige Plätze am Telefon — wir freuen uns auf Ihren Besuch.</p>
+          <address class="address-block">
+            <strong>Best Hair</strong><br />
+            Berger Straße 165<br />
+            60385 Frankfurt am Main
+          </address>
+          <p class="contact-actions">
+            <a class="btn btn-primary btn-lg" href="tel:+4969461171">069 461171</a>
+          </p>
+        </div>
+        <div class="contact-photo reveal" data-reveal>
+          <img src="assets/kontakt.jpg" alt="Friseursalon mit mehreren Plätzen — einladende Atmosphäre" width="900" height="600" loading="lazy" decoding="async" />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand"><strong>Best Hair</strong></p>
+        <p class="muted">Friseursalon für Damen &amp; Herren – Schnitt, Farbe und Bart auf der Berger Straße.</p>
+        <p class="footer-copy">© 2026 Best Hair</p>
+      </div>
+      <div>
+        <p class="footer-label">Besuch</p>
+        <p>Berger Str. 165 · Frankfurt-Bornheim</p>
+      </div>
+      <div>
+        <p class="footer-label">Rechtliches</p>
+        <p class="muted">Impressum und Angaben gemäß § 5 TMG erhalten Sie direkt im Salon.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

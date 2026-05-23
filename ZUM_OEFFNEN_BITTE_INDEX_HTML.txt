@@ -1,0 +1,9 @@
+Offline öffnen:
+
+ index.html liegt direkt neben styles.css, script.js und dem Ordner assets/.
+ In assets/ sind Fotos — nicht dort die Startdatei öffnen.
+
+ Doppelklick auf index.html → Seite läuft lokal.
+ Über „In Google Maps öffnen“ gelangt man mit Internet zur Karte.
+
+ Best Hair · Bergerstraße 165 · 60385 Frankfurt am Main
