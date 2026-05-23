@@ -6,4 +6,6 @@ Offline öffnen:
  Doppelklick auf index.html → Seite läuft lokal.
  Über „In Google Maps öffnen“ gelangt man mit Internet zur Karte.
 
+ Beim ersten Aufruf erscheint ein Passwort-Dialog (Zugang bleibt in dieser Browser-Sitzung gespeichert).
+
  Best Hair · Bergerstraße 165 · 60385 Frankfurt am Main
